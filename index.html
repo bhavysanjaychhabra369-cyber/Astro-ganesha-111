@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Astro Ganesha</title>
+    <link rel="icon" href="https://dwccgtpzoazelsbqojex.supabase.co/storage/v1/object/sign/Logo%20Astro%20ganesha/AstroGanesha.png?token=eyJraWQiOiJzdG9yYWdlLXVybC1zaWduaW5nLWtleV82MGFmMzZlMy0xZGYyLTQzY2YtOTc3YS00NjU2M2Q3Nzc5ZWIiLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJMb2dvIEFzdHJvIGdhbmVzaGEvQXN0cm9HYW5lc2hhLnBuZyIsImlhdCI6MTc2MDc5ODY4NSwiZXhwIjoxNzkyMzM0Njg1fQ.4UeIEeG4xDW4erUa3LjdJ59ZwD00bRqOvs-I_JwUKpE">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Epilogue:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'cosmic-latte': '#FFFBF5',
+                        'celestial-navy': '#192A51',
+                        'saffron': '#F4C430',
+                        'gold-light': '#FCD34D',
+                        'gold-dark': '#FBBF24',
+                    },
+                    fontFamily: {
+                        sans: ['Epilogue', 'sans-serif'],
+                    },
+                    boxShadow: {
+                        'soft': '0 4px 14px 0 rgba(0, 0, 0, 0.05)',
+                        't-soft': '0 -4px 14px 0 rgba(0, 0, 0, 0.03)',
+                    }
+                },
+            },
+        }
+    </script>
+<script type="importmap">
+{
+  "imports": {
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "@google/genai": "https://aistudiocdn.com/@google/genai@^1.25.0"
+  }
+}
+</script>
+</head>
+<body>
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+</body>
+</html>
